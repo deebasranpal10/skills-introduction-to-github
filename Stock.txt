@@ -1,0 +1,14 @@
+Product Data Analysis Report
+============================
+
+Statistics for 'Stock':
+  Count:         100
+  Mean:          545.71
+  Median:        575.50
+  Min:           10.00
+  Max:           998.00
+  Std Deviation: 265.38
+  Unique values: 96
+  1st Quartile:  347.50
+  3rd Quartile:  749.25
+

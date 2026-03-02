@@ -1,0 +1,5 @@
+Product Data Analysis Report
+============================
+
+No numeric data found for column 'price'.
+
